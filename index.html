@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kushal Redhu | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Base */
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background: #121212;
+      color: #e0e0e0;
+    }
+
+    /* Header */
+    header {
+      background: #1c1c1c;
+      color: #fff;
+      padding: 1.5rem 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      margin: 0;
+    }
+
+    nav a {
+      color: #ddd;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease, border-bottom 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #00e5ff;
+      border-bottom: 2px solid #00e5ff;
+    }
+
+    /* Hero */
+    #hero {
+      background: linear-gradient(135deg, #0d47a1, #1976d2, #00acc1);
+      color: white;
+      padding: 6rem 10%;
+      border-radius: 0 0 30px 30px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    }
+
+    #hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    /* About Section */
+    #about {
+      background: #1e1e1e;
+      border-radius: 20px;
+      padding: 3rem;
+      margin: 3rem auto;
+      max-width: 900px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+      text-align: left;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      text-align: center;
+      color: #00e5ff;
+    }
+
+    #about p {
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    /* Cards */
+    .project-card, .skill-card, .contact-card {
+      background: #1f1f1f;
+      margin: 1rem;
+      padding: 1.5rem 2rem;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+      display: inline-block;
+      color: #f5f5f5;
+    }
+
+    .project-card:hover, .skill-card:hover, .contact-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 25px rgba(0,229,255,0.3);
+      background: #262626;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .contact-card img {
+      width: 28px;
+      margin-right: 10px;
+      vertical-align: middle;
+      filter: invert(1);
+    }
+
+    /* Footer */
+    footer {
+      background: #0d0d0d;
+      color: #888;
+      padding: 1.5rem;
+      text-align: center;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+      border-top: 1px solid #222;
+    }
+
+    footer a {
+      color: #00e5ff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="page-load">
+    <h1>Kushal Kumar</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="blog.html">Blog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="page-load">
+    <h2>Welcome to My Portfolio</h2>
+    <p>First-year CSE student @ MSIT | Aspiring Developer | Passionate about Code 🚀</p>
+  </section>
+
+  <!-- About Me -->
+  <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    <p>Hello! I’m <strong>Kushal Kumar</strong>, a first-year Computer Science & Engineering student at <strong>Maharaja Surajmal Institute of Technology (MSIT)</strong>. </p>
+    <p>I have a passion for <strong>building projects, problem-solving, and exploring new technologies</strong>. Coding is not just my skill but also my way of creativity and expression.</p>
+    <p>Currently, I am skilled in <strong>Python, HTML, CSS, and JavaScript</strong>, and I’m constantly learning more to strengthen my development journey. My goal is to grow into a full-stack developer and create impactful tech solutions.</p>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card fade-in">Portfolio Website</div>
+    <div class="project-card fade-in">Basic To-Do App</div>
+    <div class="project-card fade-in">Calculator in Python</div>
+    <div class="project-card fade-in">Blog Template</div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-card fade-in">Python</div>
+    <div class="skill-card fade-in">HTML</div>
+    <div class="skill-card fade-in">CSS</div>
+    <div class="skill-card fade-in">JavaScript</div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact-grid">
+      <a href="mailto:kushalredhujind@gmail.com" class="contact-card">
+        <img src="images/gmail.png" alt="Email"> Email
+      </a>
+      <a href="https://www.linkedin.com/in/kushalredhu112" target="_blank" class="contact-card">
+        <img src="images/linkedin.png" alt="LinkedIn"> LinkedIn
+      </a>
+      <a href="https://github.com/Kushalredhu112" target="_blank" class="contact-card">
+        <img src="images/github.png" alt="GitHub"> GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      Icons by 
+      <a target="_blank" href="https://icons8.com/icon/98960/linkedin">LinkedIn</a>, 
+      <a target="_blank" href="https://icons8.com/icon/CTXHIG9M1gwW/gmail">Gmail</a>, 
+      <a target="_blank" href="https://icons8.com/icon/62856/github">GitHub</a> 
+      from <a target="_blank" href="https://icons8.com">Icons8</a>
+    </p>
+    <p>© 2025 Kushal Kumar | Built with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
